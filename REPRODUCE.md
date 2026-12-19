@@ -51,4 +51,4 @@ Run `python scripts/verify_external_operational_aggregates.py` from the reposito
 
 ## Scholarly versioning
 
-The current archived external-validation release `v1.2.0` is https://doi.org/10.5281/zenodo.24419660 (21 November 2026). Older releases are `v1.1.0` (https://doi.org/10.5281/zenodo.23804759) and `v1.0.0` (https://doi.org/10.5281/zenodo.23752635). The concept DOI https://doi.org/10.5281/zenodo.23752634 represents all versions. The version-specific DOI identifies the archived snapshot. Repository updates after that snapshot are tracked by Git commit. Use the version-specific DOI for exact citation.
+The current archived release `v1.3.0` is https://doi.org/10.5281/zenodo.25423673 (19 December 2026). Previous releases are `v1.2.0` (https://doi.org/10.5281/zenodo.24419660), `v1.1.0` (https://doi.org/10.5281/zenodo.23804759) and `v1.0.0` (https://doi.org/10.5281/zenodo.23752635). The concept DOI https://doi.org/10.5281/zenodo.23752634 represents all versions. The version-specific DOI identifies the archived snapshot. Repository updates after that snapshot are tracked by Git commit. Use the version-specific DOI for exact citation.

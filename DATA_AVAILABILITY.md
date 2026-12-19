@@ -4,7 +4,7 @@ The repository provides the research code, configuration records, sample-account
 
 **Repository:** https://github.com/Mahamangai/VIRCON-ERT-Reproducibility
 
-**Latest archived software (v1.2.0):** https://doi.org/10.5281/zenodo.24419660
+**Latest archived software (v1.3.0):** https://doi.org/10.5281/zenodo.25423673
 
 **Archived software (all versions):** https://doi.org/10.5281/zenodo.23752634
 
