@@ -1,0 +1,30 @@
+{
+  "seed": 20266015,
+  "bootstrap_repetitions": 10000,
+  "bootstrap_unit": "message",
+  "bootstrap_design": "paired within-event resampling",
+  "confidence_level": 0.95,
+  "interval_method": "percentile",
+  "events": [
+    "hurricane_michael_2018",
+    "noto_earthquake_2024",
+    "pakistan_floods_2022"
+  ],
+  "heldout_messages": 1200,
+  "determinate_messages": 1178,
+  "uncertain_messages": 22,
+  "request_messages": 46,
+  "frozen_threshold": 0.04049380936784016,
+  "policy_sha256": "1220c7c5685e1c112cd3c973e0cd57fdfa80554234f95ff5ec557e76d8e8065f",
+  "hypothesis_tests": "exact paired McNemar",
+  "multiple_testing_correction": "Holm",
+  "undefined_metrics": "Excluded from metric-specific bootstrap intervals; valid replicate counts reported.",
+  "analysis_status": "Retrospective comparison of frozen heldout decisions.",
+  "limitations": [
+    "Intervals condition on the three observed events.",
+    "No training-seed uncertainty is estimated.",
+    "Within-event message dependence may affect intervals.",
+    "Only 46 heldout request-positive messages.",
+    "Threshold was not adjusted using heldout outcomes."
+  ]
+}
