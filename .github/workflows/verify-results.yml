@@ -3,7 +3,7 @@ name: Verify VIRCON-ERT saved results
 
 on:
   push:
-    branches: [main]
+    branches: [main, revision-3-cleanup]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -38,3 +38,6 @@ jobs:
 
       - name: Verify checksums and file inventory
         run: python scripts/check_release_inventory.py
+
+      - name: Verify multi-event operational aggregates
+        run: python scripts/verify_external_operational_aggregates.py

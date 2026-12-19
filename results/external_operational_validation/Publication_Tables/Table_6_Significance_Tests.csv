@@ -1,0 +1,5 @@
+comparison,endpoint,B3_only_correct,baseline_only_correct,discordant,p_value,holm_adjusted_p,significant_at_005
+B3_vs_B1,request_recovery,0,22,22,4.76837158203125e-07,9.5367431640625e-07,True
+B3_vs_B1,nonrequest_rejection,338,0,338,3.5718355977571093e-102,1.4287342391028436e-101,True
+B3_vs_B2,request_recovery,0,12,12,0.00048828125,0.00048828125,True
+B3_vs_B2,nonrequest_rejection,246,0,246,1.7686873200833427e-74,5.306061960250027e-74,True

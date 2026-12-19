@@ -1,0 +1,15 @@
+comparison,metric,difference,ci_low,ci_high,valid_bootstrap_replicates,ci_excludes_zero
+B3_minus_B1,precision,-0.005394,-0.040805,0.03308,10000,False
+B3_minus_B1,recall,-0.478261,-0.627907,-0.333333,10000,True
+B3_minus_B1,f1,-0.031884,-0.085273,0.023392,10000,False
+B3_minus_B1,f2,-0.112046,-0.192802,-0.029524,10000,True
+B3_minus_B1,alerts_per_1000,-301.666667,-327.5,-276.666667,10000,True
+B3_minus_B1,false_alerts_per_1000,-281.666667,-306.666667,-256.666667,10000,True
+B3_minus_B1,missed_requests_per_1000,18.333333,11.666667,26.666667,10000,True
+B3_minus_B2,precision,0.005274,-0.027411,0.041133,10000,False
+B3_minus_B2,recall,-0.26087,-0.394737,-0.139535,10000,True
+B3_minus_B2,f1,-0.010314,-0.058387,0.038587,10000,False
+B3_minus_B2,f2,-0.061054,-0.131928,0.010046,10000,False
+B3_minus_B2,alerts_per_1000,-216.666667,-239.166667,-194.166667,10000,True
+B3_minus_B2,false_alerts_per_1000,-205.0,-227.5,-182.5,10000,True
+B3_minus_B2,missed_requests_per_1000,10.0,5.0,15.833333,10000,True

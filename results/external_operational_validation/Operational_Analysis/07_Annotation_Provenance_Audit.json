@@ -1,0 +1,10 @@
+{
+  "development_rows": 2153,
+  "missing_rater_1": 502,
+  "missing_rater_2": 502,
+  "missing_adjudicated_labels": 0,
+  "annotation_source_counts": {
+    "NOT_RECORDED": 1651,
+    "previously_adjudicated_turkey_syria_2023": 502
+  }
+}

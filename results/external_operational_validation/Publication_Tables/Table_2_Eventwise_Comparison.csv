@@ -1,0 +1,13 @@
+event,policy,actual_requests,alerts,true_positive,false_positive,false_negative,precision,recall,f1,f2,alerts_per_1000
+hurricane_michael_2018,B0_Always_Nonrequest,12,0,0,0,12,,0.0,0.0,0.0,0.0
+hurricane_michael_2018,B1_Uncalibrated_05,12,98,9,89,3,0.0918,0.75,0.1636,0.3082,245.0
+hurricane_michael_2018,B2_Original_Triage,12,79,7,72,5,0.0886,0.5833,0.1538,0.2756,197.5
+hurricane_michael_2018,B3_Frozen_Calibrated,12,21,5,16,7,0.2381,0.4167,0.303,0.3623,52.5
+noto_earthquake_2024,B0_Always_Nonrequest,3,0,0,0,3,,0.0,0.0,0.0,0.0
+noto_earthquake_2024,B1_Uncalibrated_05,3,234,3,229,0,0.0129,1.0,0.0255,0.0615,585.0
+noto_earthquake_2024,B2_Original_Triage,3,205,2,201,1,0.0099,0.6667,0.0194,0.0465,512.5
+noto_earthquake_2024,B3_Frozen_Calibrated,3,76,0,75,3,0.0,0.0,0.0,0.0,190.0
+pakistan_floods_2022,B0_Always_Nonrequest,31,0,0,0,31,,0.0,0.0,0.0,0.0
+pakistan_floods_2022,B1_Uncalibrated_05,31,142,16,125,15,0.1135,0.5161,0.186,0.3019,355.0
+pakistan_floods_2022,B2_Original_Triage,31,88,9,78,22,0.1034,0.2903,0.1525,0.2133,220.0
+pakistan_floods_2022,B3_Frozen_Calibrated,31,15,1,14,30,0.0667,0.0323,0.0435,0.036,37.5

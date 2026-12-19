@@ -6,7 +6,7 @@ This directory contains three additional notebooks archived from the author's Ka
 
 1. **`VIRCON_ERT_Round2_Checkpoint_Grid_Kaggle.ipynb`**: earlier five-fold, seed-based checkpoint-grid experiments. Requires the original historical data, checkpoint-grid trainer, and private state files; **not** a standalone benchmark.
 2. **`VIRCON_ERT_Round2_Recovery_And_Independence_Kaggle.ipynb`**: intermediate continuation for recovery of 62 recorded results, 40 detailed run folders, revised trainer, and independent-event preprocessing. Contains embedded research code and summary-result archives, not complete source datasets or model checkpoints. This notebook has cells from different stages and is **not** a proven one-click end-to-end replay.
-3. **`IJIES_TurkeySyria_2023_Frozen_Three_Model_Analysis_Kaggle.ipynb`**: the latest completed frozen Turkey–Syria 2023 independent-event evaluation and 3-model comparison (VIRCON-ERT, Crisis CT-M1, and TF-IDF + LinearSVC), followed by post-benchmark bootstrap/error analysis. It requires matching archived training TSV, frozen annotated external-event dataset, and model checkpoint artifacts.
+3. **`VIRCON_ERT_TurkeySyria_2023_External_Benchmark.ipynb`**: the latest completed frozen Turkey–Syria 2023 independent-event evaluation and 3-model comparison (VIRCON-ERT, Crisis CT-M1, and TF-IDF + LinearSVC), followed by post-benchmark bootstrap/error analysis. It requires matching archived training TSV, frozen annotated external-event dataset, and model checkpoint artifacts.
 
 ## Reproducibility boundary
 
