@@ -29,8 +29,8 @@ Original development and final confirmation were performed in Google Colab on a 
 2. Reconstruct the study's **prepared/filtered** CrisisBench TSV input files. Their provenance differs from the original publisher partitions. See `data_provenance/complete_sample_accounting.csv` and `input_file_hashes.json`.
 3. Verify original input SHA-256 hashes with `data_provenance/input_file_hashes.json` (they describe the *prepared* files, not upstream datasets).
 4. Load `data_provenance/canonical_event_map_and_counts.csv`, `event_disjoint_fold_assignment.csv` and the exact triage mapping. Do not generate fresh random folds for a purported exact replay.
-5. Start with `notebooks/VIRCON_IJIES_Reviewer_Revision_SELF_CONTAINED_COLAB_SAFE.ipynb` and the companion `scripts/VIRCON_IJIES_Rigorous_Reviewer_Rerun.py` to reproduce sparse/MiniLM baselines.
-6. Follow `notebooks/VIRCON_IJIES_Continuation_Full_Strengthening.ipynb` for fine-tuned DistilBERT and external HumAID evaluations, then `notebooks/VIRCON_ERHT_Final_Model.ipynb` for event-aware ablations. Read the final configuration in `configs/vircon_ert_final_confirmation.json`.
+5. Start with `notebooks/VIRCON_ERT_Training_and_Validation_Colab.ipynb` and the companion `scripts/vircon_ert_rigorous_validation.py` to reproduce sparse/MiniLM baselines.
+6. Follow `notebooks/VIRCON_ERT_Extended_Validation.ipynb` for fine-tuned DistilBERT and external HumAID evaluations, then `notebooks/VIRCON_ERHT_Final_Model.ipynb` for event-aware ablations. Read the final configuration in `configs/vircon_ert_final_confirmation.json`.
 7. Record the seed, PyTorch/CUDA/Transformers versions, hardware, file hashes, actual commands, runtime logs and resulting predictions. Distinguish architecture-development results from frozen confirmation results.
 8. Recalculate metrics on the newly generated predictions and compare with `results/`. Minor differences across GPU kernels or dependencies may occur even under deterministic controls.
 

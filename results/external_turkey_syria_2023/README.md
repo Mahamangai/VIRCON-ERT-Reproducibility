@@ -8,7 +8,7 @@ This directory is an **incremental reproducibility supplement** for the public `
 - `analysis/`: 8 text-free supplementary paired-bootstrap, class-error, request-alert and annotation-audit files.
 - `NEW_FILES_SHA256SUMS.txt`: SHA-256 integrity list for those 33 archived outputs.
 - `../../scripts/verify_turkey2023_external.py`: output integrity and consistency verifier.
-- `../../scripts/IJIES_Cell11_Post_Benchmark_Analysis.py`: supplementary post-benchmark analysis source.
+- `../../scripts/external_benchmark_error_analysis.py`: supplementary post-benchmark analysis source.
 
 ## Verification (CPU only)
 
