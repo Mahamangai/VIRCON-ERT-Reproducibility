@@ -1,6 +1,6 @@
 # How to reproduce VIRCON-ERT findings
 
-This repository currently supports **two distinct, explicitly bounded workflows**.
+This guide covers saved-result checks and the historical experiment workflows.
 
 ## A. Recalculate saved results (automated, no GPU)
 
@@ -13,13 +13,14 @@ python -m pip install -r requirements-ci.txt
 python scripts/verify_saved_results.py
 python scripts/check_release_inventory.py
 python scripts/verify_turkey2023_external.py
+python scripts/verify_external_operational_aggregates.py
 ```
 
 The first script recalculates selected accuracy, macro-F1, event-fold, annotation agreement, and bootstrap checks from **saved output files**. The second verifies the SHA-256 hashes of the frozen release files and checks some basic package hygiene. **Neither retrains a model.**
 
 ### GitHub Actions
 
-Every push or pull request to `main`, as well as a manual invocation, runs `.github/workflows/verify-results.yml`. Look for a **green checkmark** under **Actions → Verify VIRCON-ERT saved results**. CI checks do not imply successful clean training.
+Pushes to `main` or `revision-3-cleanup`, pull requests targeting `main`, and manual invocations run `.github/workflows/verify-results.yml`. Look for a **green checkmark** under **Actions → Verify VIRCON-ERT saved results**. CI checks do not imply successful clean training.
 
 ## B. Full experiment reproduction (GPU; manual sequence not yet validated)
 
@@ -44,6 +45,10 @@ Open `notebooks/Verify_VIRCON_ERT_Saved_Results.ipynb` in Google Colab and run a
 
 Saved-result checks and outputs: [`results/external_turkey_syria_2023/README.md`](results/external_turkey_syria_2023/README.md). The [Kaggle notebook guide](notebooks/README_NOV2026_KAGGLE.md) identifies the checkpoint-grid, recovery, and frozen three-model comparison notebooks and their order. Those notebooks contain sanitized sources with saved cell outputs removed. Exact inference/training requires separately obtained checksum-matched CrisisBench inputs, the frozen 600-message evaluation dataset, and the original VIRCON-ERT and Crisis CT-M1 checkpoint files. These restricted inputs and checkpoint binaries are not in the public archive. A complete fresh GPU replay has not been verified.
 
+## E. Multi-event operational validation
+
+Run `python scripts/verify_external_operational_aggregates.py` from the repository root to check the checksum inventory and selected values in the aggregate results table. The [multi-event operational validation supplement](results/external_operational_validation/README.md) describes the released files, development annotation provenance and evaluation scope. The saved-result checks use CPU only.
+
 ## Scholarly versioning
 
-The current archived external-validation release `v1.2.0` is https://doi.org/10.5281/zenodo.24419660 (21 November 2026). Older releases are `v1.1.0` (https://doi.org/10.5281/zenodo.23804759) and `v1.0.0` (https://doi.org/10.5281/zenodo.23752635). The concept DOI https://doi.org/10.5281/zenodo.23752634 represents all versions. These README/citation documentation corrections are made to the current `main` branch **after** the archived v1.2.0 release; they do not rewrite the immutable v1.2.0 Zenodo ZIP or its Git tag. Use the version-specific DOI for exact citation.
+The current archived external-validation release `v1.2.0` is https://doi.org/10.5281/zenodo.24419660 (21 November 2026). Older releases are `v1.1.0` (https://doi.org/10.5281/zenodo.23804759) and `v1.0.0` (https://doi.org/10.5281/zenodo.23752635). The concept DOI https://doi.org/10.5281/zenodo.23752634 represents all versions. The version-specific DOI identifies the archived snapshot. Repository updates after that snapshot are tracked by Git commit. Use the version-specific DOI for exact citation.

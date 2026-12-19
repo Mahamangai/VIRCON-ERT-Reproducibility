@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check v1.0.0's archived artifact hashes and basic public-file hygiene.
+"""Check repository artifact hashes and basic public-file hygiene.
 
 This does NOT prove that GPU training is reproducible. It validates frozen
 research artifacts and flags some common accidental data disclosures.
@@ -9,7 +9,6 @@ from pathlib import Path
 import hashlib
 import json
 import csv
-import re
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -32,9 +31,17 @@ if missing:
 
 sums = ROOT / 'SHA256SUMS.txt'
 if not sums.is_file():
-    raise SystemExit('The original SHA256SUMS.txt is absent.')
+    raise SystemExit('SHA256SUMS.txt is absent.')
 
-n = 0
+with (ROOT / 'FILE_MANIFEST.csv').open(newline='', encoding='utf-8') as stream:
+    manifest = {}
+    for row in csv.DictReader(stream):
+        path = row['path']
+        if path in manifest:
+            raise SystemExit('Duplicate manifest path: ' + path)
+        manifest[path] = (row['sha256'], int(row['size_bytes']))
+
+verified = set()
 for line in sums.read_text(encoding='utf-8').splitlines():
     if not line.strip():
         continue
@@ -42,20 +49,24 @@ for line in sums.read_text(encoding='utf-8').splitlines():
         expected_hash, rel = line.split('  ', 1)
     except ValueError:
         raise SystemExit('Unrecognized checksum line: ' + line[:120])
-    # Reject dangerous and malformed paths. Preserve immutable v1.0.0 hashes.
     rel_path = Path(rel)
     if rel_path.is_absolute() or '..' in rel_path.parts:
         raise SystemExit('Unsafe checksum path: ' + rel)
     target = (ROOT / rel_path).resolve()
     if not target.is_file() or ROOT.resolve() not in target.parents:
         raise SystemExit('Checksum source is missing/outside repository: ' + rel)
+    if rel in verified or manifest.get(rel) != (expected_hash, target.stat().st_size):
+        raise SystemExit('Checksum and manifest inventory differ: ' + rel)
     digest = hashlib.sha256()
     with target.open('rb') as f:
         for block in iter(lambda: f.read(1024 * 1024), b''):
             digest.update(block)
     if digest.hexdigest().lower() != expected_hash.strip().lower():
         raise SystemExit('SHA-256 mismatch: ' + rel)
-    n += 1
+    verified.add(rel)
+
+if verified != set(manifest):
+    raise SystemExit('The checksum file and manifest list different paths.')
 
 # Check known public result CSV headers. A clean header does not guarantee
 # privacy; human/legal review of all released material remains essential.
@@ -73,8 +84,7 @@ for path in (ROOT / 'results').rglob('*.csv'):
         raise SystemExit(f'Potential restricted source columns in {path.relative_to(ROOT)}: {sorted(bad)}')
     checked_headers += 1
 
-# The frozen release includes 4 intentionally cleaned Colab notebooks. Ensure
-# they remain valid JSON; outputs are not treated as a guarantee of code safety.
+# Check that all tracked research notebooks parse as JSON.
 notebooks = list((ROOT / 'notebooks').glob('*.ipynb'))
 for path in notebooks:
     with path.open(encoding='utf-8') as f:
@@ -82,8 +92,8 @@ for path in notebooks:
     if 'cells' not in nb:
         raise SystemExit('Invalid notebook: ' + str(path))
 
-print(f'PASS: {n} archived v1.0.0 file checksums match')
+print(f'PASS: {len(verified)} file checksums and manifest entries match')
 print(f'PASS: {len(EXPECTED)} expected research paths exist')
 print(f'PASS: {checked_headers} result CSV headers checked for restricted raw-text fields')
-print(f'PASS: {len(notebooks)} Colab notebooks are valid JSON')
+print(f'PASS: {len(notebooks)} research notebooks are valid JSON')
 print('Scope: provenance and saved predictions only, not model retraining.')

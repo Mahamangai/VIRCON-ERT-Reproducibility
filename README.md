@@ -17,7 +17,7 @@
 | `data_provenance/` | Sample accounting, taxonomy mapping, canonical event mapping, event fold assignments, and input hashes |
 | `results/` | Fixed-split and event-disjoint predictions, baseline comparisons, external HumAID results, statistical tests, and audit summaries |
 | `environment/` | Captured package and environment information |
-| `reviewer/` | Mapping between IJIES reviewer comments and associated outputs |
+| `reviewer/` | Mapping between reviewer comments and validation evidence |
 
 Large event-disjoint prediction data are stored in compressed `.csv.gz` format, which is read directly by the verification script.
 
@@ -30,6 +30,7 @@ python -m pip install -r requirements-ci.txt
 python scripts/verify_saved_results.py
 python scripts/check_release_inventory.py
 python scripts/verify_turkey2023_external.py
+python scripts/verify_external_operational_aggregates.py
 ```
 
 The saved-results test recalculates selected classification scores, triage metrics, event-disjoint comparisons, audit agreement, and statistical summaries from archived experiment outputs. The inventory test checks archived file checksums and selected CSV column names. The GitHub Actions workflow runs these checks automatically.
@@ -45,6 +46,10 @@ The repository preserves the difference between the official CrisisBench fixed-s
 ## November 2026 independent-event benchmark
 
 The [Turkey–Syria 2023 external evaluation supplement](results/external_turkey_syria_2023/README.md) includes 600-message / 504 disaster-relevant results for VIRCON-ERT, CrisisTransformer CT-M1, and TF-IDF + LinearSVC; class-level confusion matrices; matched-session inference timing; paired bootstrap comparisons; and false-request/error analysis. Cleaned Kaggle notebooks and [execution notes](notebooks/README_NOV2026_KAGGLE.md) are also archived. The source messages and large trained checkpoints are not distributed; saved-result verification is not the same as clean-environment GPU retraining. In the relevant subset, only eight request-positive messages were identified and the proposed model generated 108 false request alerts.
+
+## Multi-event operational validation
+
+The [multi-event operational validation supplement](results/external_operational_validation/README.md) contains figures, tables and analysis metadata for 1,200 held-out messages across Hurricane Michael, the Pakistan floods and the Noto earthquake. The frozen policy produced 112 alerts and identified 6 of 46 requests. The aggregate verifier checks the files against their checksum inventory and confirms selected arithmetic. Recomputing metrics from individual predictions requires the underlying evidence.
 
 ## Dataset sources
 

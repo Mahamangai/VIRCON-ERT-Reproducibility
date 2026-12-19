@@ -14,6 +14,8 @@ CrisisBench and HumAID source datasets are distributed by their original provide
 
 The released results include text-free prediction tables and manual-audit result files. Version v1.2.0 additionally includes Turkey–Syria 2023 external-event three-model comparisons, paired bootstrap, inference benchmarks, false-request/error analyses, and cleaned Kaggle notebooks under `results/external_turkey_syria_2023/` and `notebooks/`. Rights to underlying social-media messages and any annotations remain subject to their source conditions.
 
+The [multi-event operational validation supplement](results/external_operational_validation/README.md) contains aggregate tables, figures and analysis metadata. Source messages, row-level scores and annotations, and the companion notebook for this supplement are maintained privately pending review.
+
 ## Reproducibility scope
 
 `python scripts/verify_saved_results.py` recalculates selected reported numerical metrics from the archived predictions. The continuous-integration workflow also validates the tracked artifact checksums and selected CSV headers. These checks do not constitute independent complete retraining of the neural models from scratch. The notebooks document the historical Colab experiments and may require local data, pretrained-model downloads, and environment updates for a clean retraining attempt.
