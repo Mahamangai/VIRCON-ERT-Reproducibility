@@ -1,0 +1,16 @@
+outer_fold,inner_validation_folds,variant,pooled_inner_macro_f1,selected
+1,2 3,full,0.4278898284553698,True
+1,2 3,no_event,0.4251619173950614,False
+1,2 3,no_contrastive,0.4253658988970575,False
+2,3 4,full,0.4314350169748137,True
+2,3 4,no_event,0.4301350753306787,False
+2,3 4,no_contrastive,0.42807811371168136,False
+3,4 5,full,0.47597269457824803,True
+3,4 5,no_event,0.47282167142883186,False
+3,4 5,no_contrastive,0.4716433851777438,False
+4,5 1,full,0.45101890158768115,False
+4,5 1,no_event,0.45136600575378993,False
+4,5 1,no_contrastive,0.45626848218771543,True
+5,1 2,full,0.46386946845243066,True
+5,1 2,no_event,0.4626737218851055,False
+5,1 2,no_contrastive,0.46318083101511187,False

@@ -49,6 +49,10 @@ Saved-result checks and outputs: [`results/external_turkey_syria_2023/README.md`
 
 Run `python scripts/verify_external_operational_aggregates.py` from the repository root to check the checksum inventory and selected values in the aggregate results table. The [multi-event operational validation supplement](results/external_operational_validation/README.md) describes the released files, development annotation provenance and evaluation scope. The saved-result checks use CPU only.
 
+## F. Nested same-corpus event evaluation
+
+The [nested event supplement](results/nested_event_evaluation/README.md) provides the fixed label universe, training and selection settings, model revisions, and aggregate results. The repository inventory verifies the released aggregate files. Recomputing the nested metrics from individual predictions requires the underlying run archive.
+
 ## Scholarly versioning
 
 The current archived release `v1.3.0` is https://doi.org/10.5281/zenodo.25423673 (19 December 2026). Previous releases are `v1.2.0` (https://doi.org/10.5281/zenodo.24419660), `v1.1.0` (https://doi.org/10.5281/zenodo.23804759) and `v1.0.0` (https://doi.org/10.5281/zenodo.23752635). The concept DOI https://doi.org/10.5281/zenodo.23752634 represents all versions. The version-specific DOI identifies the archived snapshot. Repository updates after that snapshot are tracked by Git commit. Use the version-specific DOI for exact citation.

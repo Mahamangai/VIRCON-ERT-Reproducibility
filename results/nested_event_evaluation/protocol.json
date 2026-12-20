@@ -1,0 +1,127 @@
+{
+  "candidate_loss_weights_humanitarian_triage_request_contrastive_event": {
+    "full": [
+      1,
+      0.6,
+      0.5,
+      0.1,
+      0.05
+    ],
+    "no_contrastive": [
+      1,
+      0.6,
+      0.5,
+      0,
+      0.05
+    ],
+    "no_event": [
+      1,
+      0.6,
+      0.5,
+      0.1,
+      0
+    ]
+  },
+  "candidate_order": [
+    "full",
+    "no_event",
+    "no_contrastive"
+  ],
+  "causal": {
+    "alpha": 0.1,
+    "bias_weight": 0.2,
+    "loss": "Unweighted; raw tweet tokenizer and NER bias features; known broad disaster types.",
+    "mask_rate": 0.5,
+    "scope": "Existing project adaptation, not the official authors\u2019 implementation.",
+    "source": "https://aclanthology.org/2025.findings-ijcnlp.2/"
+  },
+  "hub_revisions": {
+    "TweebankNLP/bertweet-tb2_wnut17-ner": "af754e27765c8c9db1ff7a31505a465000346aec",
+    "crisistransformers/CT-M1-Complete": "2581c27031936a6da816194998683ec01fc74a0a",
+    "distilbert-base-uncased": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "google-bert/bert-base-uncased": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  "inner_validation_folds": {
+    "1": [
+      2,
+      3
+    ],
+    "2": [
+      3,
+      4
+    ],
+    "3": [
+      4,
+      5
+    ],
+    "4": [
+      5,
+      1
+    ],
+    "5": [
+      1,
+      2
+    ]
+  },
+  "input_sha256": {
+    "assignment": "5db9464c8d619feb0ab021aee469ca79e42212faa482b37da3429c03c9fb7555",
+    "test": "a664ce57f40c8791228d5a00ab43c23965c2f1be90fde4307413217fca8d1a86",
+    "train": "5e3dd75d1dcbdba893d8d731795b51853d04708547a9bdc2bd18a0b54b82541b"
+  },
+  "label_universe": [
+    "affected_individual",
+    "caution_and_advice",
+    "displaced_and_evacuations",
+    "donation_and_volunteering",
+    "infrastructure_and_utilities_damage",
+    "injured_or_dead_people",
+    "missing_and_found_people",
+    "not_humanitarian",
+    "requests_or_needs",
+    "response_efforts",
+    "sympathy_and_support"
+  ],
+  "name": "VIRCON-ERT nested same-corpus event evaluation",
+  "neural_training": {
+    "batch": 24,
+    "checkpoint": "final epoch",
+    "epochs": 2,
+    "gradient_clip": 1,
+    "lr": 2e-05,
+    "maximum_tokens": 128,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01
+  },
+  "outer_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "outer_models": [
+    "vircon_nested",
+    "distilbert",
+    "crisis",
+    "causal"
+  ],
+  "scope": "Historical corpus and candidate family. Outer data excluded from each new selection and fit.",
+  "scoring": "Eleven-class argmax; request override disabled. Fixed 11 labels, undefined class F1 set to zero.",
+  "seed": 20266008,
+  "selection": "Largest pooled inner-validation 11-class macro F1. Exact ties follow candidate order.",
+  "source_sha256": {
+    "causal_comparator.py": "04fb4b67843fd45a2f9b3782b1c7e791413fb40a34499878d8f9033537c8478f",
+    "data_protocol.py": "6a14d0d23e3b6f8fe9f8ab6e8791033f4cb25d5874fb23ec35d1b527697e7e63",
+    "metrics.py": "63628a7f2b73b03f8b126c469fe0113f60fc7313f1fd50fb4085f6461a56b7fc",
+    "model.py": "1cf88c18a63466fbb17332fcf2385f3ff23546252c01289ce53519ce2e04bd57",
+    "nested.py": "95eacf9d1152c3933e64da1d2d61f4c1f2982627aa8f6b8d5ec9b2dd61408c28",
+    "run_experiment.py": "5319e68ee2a829a1ad4862304cf8a94fbe7c026ba91636c4a9758fcfb253366c",
+    "run_experiment_resumable.py": "000d1521a3008339130cbc73546a19fe6d8fcef0696fb66cf352e26a64a53452"
+  },
+  "statistics": {
+    "event_cluster_draws": 10000,
+    "interval": "Percentile 95% CI; paired pooled macro F1 difference.",
+    "seed": 20266011,
+    "test": "Centered bootstrap, absolute two-sided tails with plus-one correction; Holm across three comparator contrasts."
+  }
+}

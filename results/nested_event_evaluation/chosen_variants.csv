@@ -1,0 +1,6 @@
+chosen,outer_fold,validation_folds
+full,1,"[2, 3]"
+full,2,"[3, 4]"
+full,3,"[4, 5]"
+no_contrastive,4,"[5, 1]"
+full,5,"[1, 2]"
