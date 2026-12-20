@@ -51,6 +51,10 @@ The [Turkey–Syria 2023 external evaluation supplement](results/external_turkey
 
 The [multi-event operational validation supplement](results/external_operational_validation/README.md) contains figures, tables and analysis metadata for 1,200 held-out messages across Hurricane Michael, the Pakistan floods and the Noto earthquake. The frozen policy produced 112 alerts and identified 6 of 46 requests. The aggregate verifier checks the files against their checksum inventory and confirms selected arithmetic. Recomputing metrics from individual predictions requires the underlying evidence.
 
+## Nested same-corpus event evaluation
+
+The [nested event evaluation supplement](results/nested_event_evaluation/README.md) reports matched eleven-class comparisons across five outer folds, 67,243 CrisisBench messages and 50 events. It includes the evaluation protocol, inner-fold selection results, pooled metrics, paired event-level estimates, and per-event tables.
+
 ## Dataset sources
 
 CrisisBench and HumAID source datasets are obtained from their original providers subject to applicable usage requirements. Original input message text is not supplied in this repository. Prepared input hashes and dataset-accounting details are recorded in `data_provenance/`. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md).

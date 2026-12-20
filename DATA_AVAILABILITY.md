@@ -16,6 +16,8 @@ The released results include text-free prediction tables and manual-audit result
 
 The [multi-event operational validation supplement](results/external_operational_validation/README.md) contains aggregate tables, figures and analysis metadata. Source messages, row-level scores and annotations, and the companion notebook for this supplement are maintained privately pending review.
 
+The [nested event evaluation supplement](results/nested_event_evaluation/README.md) releases the protocol, fold-level selection evidence and aggregate results. Source messages, row-level predictions and checkpoints for this supplement are maintained in the run archive.
+
 ## Reproducibility scope
 
 `python scripts/verify_saved_results.py` recalculates selected reported numerical metrics from the archived predictions. The continuous-integration workflow also validates the tracked artifact checksums and selected CSV headers. These checks do not constitute independent complete retraining of the neural models from scratch. The notebooks document the historical Colab experiments and may require local data, pretrained-model downloads, and environment updates for a clean retraining attempt.
