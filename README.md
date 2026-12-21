@@ -3,7 +3,7 @@
 **Reproducibility materials** for the study **“VIRCON-ERT: An Event-Aware Triage Transformer for Humanitarian Social Media Classification and Disaster Response”** by S. Mahalakshmi and R. Bagavathi Lakshmi.
 
 - **Public repository:** https://github.com/Mahamangai/VIRCON-ERT-Reproducibility
-- **Latest archived release (v1.3.0, 19 December 2026):** https://doi.org/10.5281/zenodo.25423673
+- **Latest archived release (v1.4.0, 21 December 2026):** https://doi.org/10.5281/zenodo.25472687
 - **Archived software (all versions):** https://doi.org/10.5281/zenodo.23752634
 - **Automated saved-result checks:** https://github.com/Mahamangai/VIRCON-ERT-Reproducibility/actions/workflows/verify-results.yml
 
@@ -67,6 +67,6 @@ CrisisBench and HumAID source datasets are obtained from their original provider
 
 Please cite the relevant manuscript and the archived software release:
 
-Mahalakshmi, S., & Bagavathi Lakshmi, R. (2026). *VIRCON-ERT: An Event-Aware Triage Transformer for Humanitarian Social Media Classification and Disaster Response — Reproducibility Materials* (v1.3.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25423673
+Mahalakshmi, S., & Bagavathi Lakshmi, R. (2026). *VIRCON-ERT: An Event-Aware Triage Transformer for Humanitarian Social Media Classification and Disaster Response — Reproducibility Materials* (v1.4.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25472687
 
 See [CITATION.cff](CITATION.cff) for citation metadata and [CITATION_AND_LICENSE.md](CITATION_AND_LICENSE.md) for attribution and reuse information.
