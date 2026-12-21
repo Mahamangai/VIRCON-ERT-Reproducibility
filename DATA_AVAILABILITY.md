@@ -18,6 +18,8 @@ The [multi-event operational validation supplement](results/external_operational
 
 The [nested event evaluation supplement](results/nested_event_evaluation/README.md) releases the protocol, fold-level selection evidence and aggregate results. Source messages, row-level predictions and checkpoints for this supplement are maintained in the run archive.
 
+The [validation evidence supplement](results/validation_evidence/README.md) provides aggregate results and protocol records for ablation, retraining, sparse reconciliation and CPU timing.
+
 ## Reproducibility scope
 
 `python scripts/verify_saved_results.py` recalculates selected reported numerical metrics from the archived predictions. The continuous-integration workflow also validates the tracked artifact checksums and selected CSV headers. These checks do not constitute independent complete retraining of the neural models from scratch. The notebooks document the historical Colab experiments and may require local data, pretrained-model downloads, and environment updates for a clean retraining attempt.

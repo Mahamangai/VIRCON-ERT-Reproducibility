@@ -1,0 +1,34 @@
+{
+  "batch_generation": "explicit_epoch_seeded_v1",
+  "batch_size": 24,
+  "checkpoint_bytes": 265966711,
+  "checkpoint_sha256": "2aee86b6b0a555f2a70d97542b9187cc577efe671de6a1290852b2a09de40313",
+  "completed_seed": 20266011,
+  "encoder_revision_hash_if_available": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "epochs": 2,
+  "eval_sha256": "a664ce57f40c8791228d5a00ab43c23965c2f1be90fde4307413217fca8d1a86",
+  "gpu": "Tesla T4",
+  "humanitarian": {
+    "accuracy": 0.8299147268955981,
+    "balanced_accuracy": 0.750284065974369,
+    "macro_f1": 0.685298144179394,
+    "n": 17356
+  },
+  "inference_request_override": true,
+  "learning_rate": 2e-05,
+  "n_eval": 17356,
+  "n_train": 61164,
+  "override_threshold": 0.5,
+  "predictions_sha256": "d2d885f089edb49a870d497bcffe41a71ec3edeed061e06c0e72c85442017d0e",
+  "python": "3.13.16",
+  "resumed": false,
+  "source_archive_sha256": "a8749821e66c0617dd2119d4294c7b22f199aaaf9be53c8f56b527aa4f16065f",
+  "torch": "2.11.0+cu130",
+  "train_sha256": "5e3dd75d1dcbdba893d8d731795b51853d04708547a9bdc2bd18a0b54b82541b",
+  "triage": {
+    "accuracy": 0.9276907121456557,
+    "balanced_accuracy": 0.9207081376402506,
+    "macro_f1": 0.8660920158743576,
+    "n": 17356
+  }
+}

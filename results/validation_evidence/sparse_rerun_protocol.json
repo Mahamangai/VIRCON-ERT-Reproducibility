@@ -1,0 +1,33 @@
+{
+  "classifiers": {
+    "lr": "L2, lbfgs, balanced, C=1, tol=0.0001, max_iter=30000",
+    "svc": "LinearSVC, balanced, dual=True, C=1, max_iter=40000"
+  },
+  "cpu_threads": 2,
+  "event_population": "Five archived canonical-event folds; pooled out-of-fold scoring",
+  "feature_settings": {
+    "common": "word unigrams and bigrams, English stop words, L2",
+    "hash": {
+      "alternate_sign": false,
+      "n_features": 65536
+    },
+    "tfidf": {
+      "max_df": 0.95,
+      "max_features": 50000,
+      "min_df": 2
+    }
+  },
+  "fixed_overlap_rows": 4,
+  "fixed_population": "Official prepared test split and exact-train-text-overlap sensitivity",
+  "inputs_sha256": {
+    "folds": "5db9464c8d619feb0ab021aee469ca79e42212faa482b37da3429c03c9fb7555",
+    "test": "a664ce57f40c8791228d5a00ab43c23965c2f1be90fde4307413217fca8d1a86",
+    "train": "5e3dd75d1dcbdba893d8d731795b51853d04708547a9bdc2bd18a0b54b82541b"
+  },
+  "macro_f1": "Fixed published label universe with zero_division=0",
+  "normalisation": "Archived data_protocol.read_tsv and normalise_text",
+  "python": "3.13.16",
+  "scikit_learn": "1.6.1",
+  "seed": 20266008,
+  "triage": "Direct triage fits three classes. Derived triage maps eleven-class predictions."
+}

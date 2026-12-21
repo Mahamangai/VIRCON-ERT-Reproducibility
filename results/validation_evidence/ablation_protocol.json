@@ -1,0 +1,43 @@
+{
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "inference": "humanitarian argmax, no request override",
+  "inputs_sha256": {
+    "fold_assignment": "5db9464c8d619feb0ab021aee469ca79e42212faa482b37da3429c03c9fb7555",
+    "test": "a664ce57f40c8791228d5a00ab43c23965c2f1be90fde4307413217fca8d1a86",
+    "train": "5e3dd75d1dcbdba893d8d731795b51853d04708547a9bdc2bd18a0b54b82541b"
+  },
+  "per_event_pilot_macro_f1": "ground-truth-present labels, zero_division=0",
+  "pilot_macro_f1": "fixed 11-class label set, zero_division=0",
+  "scheduler": "advance only when GradScaler permits an optimizer step",
+  "scripts_sha256": {
+    "audit_agreement.py": "38d09c5cd1e5cfd85fc73713fde45c37cfb1dd85b79ed5ae7ff7079bf040660e",
+    "benchmark_cpu.py": "550692220908e69930f83f4f495739493395c574d365288b606bc9ec696e39da",
+    "data_protocol.py": "6a14d0d23e3b6f8fe9f8ab6e8791033f4cb25d5874fb23ec35d1b527697e7e63",
+    "evaluate_annotated_triage.py": "5956249905cfa543e5de082210ae91822ead0e08e4d8193e0366dcccc2a898c8",
+    "metrics.py": "63628a7f2b73b03f8b126c469fe0113f60fc7313f1fd50fb4085f6461a56b7fc",
+    "model.py": "1cf88c18a63466fbb17332fcf2385f3ff23546252c01289ce53519ce2e04bd57",
+    "run_ablation_grid.py": "fa8fb202ddf5bb0d7fbc60fba5e585fff0f7a762e67750f60206f32232f751fa",
+    "run_experiment.py": "5319e68ee2a829a1ad4862304cf8a94fbe7c026ba91636c4a9758fcfb253366c",
+    "run_experiment_resumable.py": "ff5783a9aa4fc9f3d25ba11834d1cb86b8b65296d214f9ec3c35c374543bdda1",
+    "stage2_checkpoint_grid.py": "dcc1be1a565fb167f249bb6201a14ee8ae795f214d8b0d345c065b8b9ce7a9ac",
+    "workload_calibration.py": "7082fe923d2a509e41150b01f62b5acfee4b8a55898081c1c47b19740d128682"
+  },
+  "seeds": [
+    20266008,
+    20266009,
+    20266010
+  ],
+  "variants": [
+    "full",
+    "no_event",
+    "no_contrastive",
+    "no_request",
+    "no_triage"
+  ]
+}

@@ -55,6 +55,10 @@ The [multi-event operational validation supplement](results/external_operational
 
 The [nested event evaluation supplement](results/nested_event_evaluation/README.md) reports matched eleven-class comparisons across five outer folds, 67,243 CrisisBench messages and 50 events. It includes the evaluation protocol, inner-fold selection results, pooled metrics, paired event-level estimates, and per-event tables.
 
+## Additional validation evidence
+
+The [validation evidence supplement](results/validation_evidence/README.md) documents the component ablations, a fixed-split GPU retraining run, sparse baseline reconciliation and matched CPU benchmarking.
+
 ## Dataset sources
 
 CrisisBench and HumAID source datasets are obtained from their original providers subject to applicable usage requirements. Original input message text is not supplied in this repository. Prepared input hashes and dataset-accounting details are recorded in `data_provenance/`. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md).

@@ -1,0 +1,18 @@
+{
+  "batch_size": 1,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "device": "CPU",
+  "latency_scope": "Normalization, tokenization/vectorization, model forward/predict and final label",
+  "python": "3.13.16",
+  "repeats": 5,
+  "sample": "Uniform label-independent sample of official test, excluding exact training overlaps",
+  "sample_messages": 120,
+  "sample_seed": 20266008,
+  "sklearn": "1.6.1",
+  "task": "Eleven-class humanitarian prediction, request override disabled",
+  "torch": "2.11.0+cu130",
+  "torch_interop_threads_observed": 2,
+  "torch_intraop_threads": 2,
+  "training_and_model_loading_excluded": true,
+  "transformers": "4.57.6"
+}
