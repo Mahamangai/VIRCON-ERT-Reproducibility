@@ -53,6 +53,10 @@ Run `python scripts/verify_external_operational_aggregates.py` from the reposito
 
 The [nested event supplement](results/nested_event_evaluation/README.md) provides the fixed label universe, training and selection settings, model revisions, and aggregate results. The repository inventory verifies the released aggregate files. Recomputing the nested metrics from individual predictions requires the underlying run archive.
 
+## G. Additional validation evidence
+
+The [validation evidence supplement](results/validation_evidence/README.md) provides protocols and aggregate results for the matched ablations, fixed-split retraining, sparse baseline reconciliation and matched CPU timing. The inventory verifies the files. Exact replay requires the prepared inputs and the recorded training environment.
+
 ## Scholarly versioning
 
 The current archived release `v1.3.0` is https://doi.org/10.5281/zenodo.25423673 (19 December 2026). Previous releases are `v1.2.0` (https://doi.org/10.5281/zenodo.24419660), `v1.1.0` (https://doi.org/10.5281/zenodo.23804759) and `v1.0.0` (https://doi.org/10.5281/zenodo.23752635). The concept DOI https://doi.org/10.5281/zenodo.23752634 represents all versions. The version-specific DOI identifies the archived snapshot. Repository updates after that snapshot are tracked by Git commit. Use the version-specific DOI for exact citation.
